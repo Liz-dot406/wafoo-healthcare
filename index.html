@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wafoo Healthcare</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+      background-color: #f9fdfb;
+      color: #333;
+    }
+
+    /* HEADER */
+    header {
+      background: linear-gradient(90deg, #0066cc, #00aa88);
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0px 3px 6px rgba(0,0,0,0.2);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 22px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #ffeb3b;
+    }
+
+    /* HERO */
+    #hero {
+      background: url('https://images.unsplash.com/photo-1580281657521-4a6e60d6b1c9?auto=format&fit=crop&w=1350&q=80') no-repeat center/cover;
+      color: white;
+      padding: 180px 20px 150px 20px;
+      text-align: center;
+    }
+    #hero h2 {
+      font-size: 42px;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    }
+    #hero p {
+      font-size: 20px;
+      margin-bottom: 20px;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+    }
+    #hero a {
+      background: #00aa88;
+      color: white;
+      padding: 14px 30px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    #hero a:hover {
+      background-color: #008877;
+      transform: scale(1.05);
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 100px 20px;
+      text-align: center;
+    }
+    #about { background-color: #f0fdf9; }
+    #services { background-color: #ffffff; }
+    #team { background-color: #f0fdf9; }
+    #contact { background-color: #ffffff; }
+
+    h2 {
+      color: #0066cc;
+      margin-bottom: 25px;
+    }
+
+    /* SERVICES */
+    .services-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .service {
+      flex: 1 1 200px;
+      background: #e6f7f4;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0px 2px 4px rgba(0,0,0,0.1);
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .service:hover {
+      background: #c0f0e0;
+      transform: scale(1.05);
+    }
+    .service i {
+      color: #0066cc;
+      margin-bottom: 10px;
+      font-size: 24px;
+      display: block;
+    }
+
+    /* TEAM */
+    .team-member {
+      margin: 20px auto;
+      padding: 20px;
+      background: #f0f8ff;
+      border-radius: 8px;
+      box-shadow: 0px 2px 4px rgba(0,0,0,0.1);
+      max-width: 400px;
+    }
+    .team-member i {
+      color: #00aa88;
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    /* CONTACT FORM */
+    form input, form textarea {
+      padding: 10px;
+      width: 80%;
+      margin: 5px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+    form button {
+      background-color: #00aa88;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-top: 10px;
+    }
+    form button:hover {
+      background-color: #008877;
+      transform: scale(1.05);
+    }
+
+    /* FOOTER */
+    footer {
+      background: #0066cc;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    footer a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .services-list {
+        flex-direction: column;
+        align-items: center;
+      }
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Wafoo Healthcare</h1>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#team">Team</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero">
+    <h2>Welcome to Wafoo Healthcare</h2>
+    <p>"We are better at making you feel better"</p>
+    <a href="#services">Explore Services</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Wafoo Healthcare is dedicated to providing affordable and quality medical services in Nyeri. We aim to serve the community with compassion, professionalism, and excellence in healthcare.</p>
+    <p><strong>📍 Location:</strong> Nyeri</p>
+    <p><strong>📞 Phone:</strong> 0724348770</p>
+    <p><strong>📧 Email:</strong> wafoohealthcare@gmail.com</p>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services-list">
+      <div class="service"><i class="fas fa-stethoscope"></i> Consultation</div>
+      <div class="service"><i class="fas fa-procedures"></i> Inpatient</div>
+      <div class="service"><i class="fas fa-hospital-user"></i> Outpatient</div>
+      <div class="service"><i class="fas fa-prescription-bottle-alt"></i> Pharmacy</div>
+      <div class="service"><i class="fas fa-vials"></i> Laboratory</div>
+      <div class="service"><i class="fas fa-truck"></i> Door-to-Door Delivery</div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team">
+    <h2>Our Team</h2>
+    <div class="team-member">
+      <i class="fas fa-user-md"></i>
+      <h3>Director</h3>
+      <p>Dr. Jame W. Barasa</p>
+    </div>
+    <div class="team-member">
+      <i class="fas fa-users"></i>
+      <h3>Doctors</h3>
+      <p>Our qualified doctors are always ready to provide quality care and attention.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📞 0724348770 | 📧 wafoohealthcare@gmail.com | 📍 Nyeri</p>
+    <form>
+      <input type="text" placeholder="Your Name" required><br>
+      <input type="email" placeholder="Your Email" required><br>
+      <textarea placeholder="Your Message" required></textarea><br>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Wafoo Healthcare | All Rights Reserved</p>
+    <p>
+      <a href="#hero">Home</a> | 
+      <a href="#about">About</a> | 
+      <a href="#services">Services</a> | 
+      <a href="#team">Team</a> | 
+      <a href="#contact">Contact</a>
+    </p>
+  </footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wafoo Healthcare</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+      background-color: #f9fdfb;
+      color: #333;
+    }
+
+    /* HEADER */
+    header {
+      background: linear-gradient(90deg, #0066cc, #00aa88);
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0px 3px 6px rgba(0,0,0,0.2);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 22px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #ffeb3b;
+    }
+
+    /* HERO */
+    #hero {
+      background: url('https://images.unsplash.com/photo-1580281657521-4a6e60d6b1c9?auto=format&fit=crop&w=1350&q=80') no-repeat center/cover;
+      color: white;
+      padding: 180px 20px 150px 20px;
+      text-align: center;
+    }
+    #hero h2 {
+      font-size: 42px;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    }
+    #hero p {
+      font-size: 20px;
+      margin-bottom: 20px;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+    }
+    #hero a {
+      background: #00aa88;
+      color: white;
+      padding: 14px 30px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    #hero a:hover {
+      background-color: #008877;
+      transform: scale(1.05);
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 100px 20px;
+      text-align: center;
+    }
+    #about { background-color: #f0fdf9; }
+    #services { background-color: #ffffff; }
+    #team { background-color: #f0fdf9; }
+    #contact { background-color: #ffffff; }
+
+    h2 {
+      color: #0066cc;
+      margin-bottom: 25px;
+    }
+
+    /* SERVICES */
+    .services-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .service {
+      flex: 1 1 200px;
+      background: #e6f7f4;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0px 2px 4px rgba(0,0,0,0.1);
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .service:hover {
+      background: #c0f0e0;
+      transform: scale(1.05);
+    }
+    .service i {
+      color: #0066cc;
+      margin-bottom: 10px;
+      font-size: 24px;
+      display: block;
+    }
+
+    /* TEAM */
+    .team-member {
+      margin: 20px auto;
+      padding: 20px;
+      background: #f0f8ff;
+      border-radius: 8px;
+      box-shadow: 0px 2px 4px rgba(0,0,0,0.1);
+      max-width: 400px;
+    }
+    .team-member i {
+      color: #00aa88;
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    /* CONTACT FORM */
+    form input, form textarea {
+      padding: 10px;
+      width: 80%;
+      margin: 5px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+    form button {
+      background-color: #00aa88;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-top: 10px;
+    }
+    form button:hover {
+      background-color: #008877;
+      transform: scale(1.05);
+    }
+
+    /* FOOTER */
+    footer {
+      background: #0066cc;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    footer a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .services-list {
+        flex-direction: column;
+        align-items: center;
+      }
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Wafoo Healthcare</h1>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#team">Team</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero">
+    <h2>Welcome to Wafoo Healthcare</h2>
+    <p>"We are better at making you feel better"</p>
+    <a href="#services">Explore Services</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Wafoo Healthcare is dedicated to providing affordable and quality medical services in Nyeri. We aim to serve the community with compassion, professionalism, and excellence in healthcare.</p>
+    <p><strong>📍 Location:</strong> Nyeri</p>
+    <p><strong>📞 Phone:</strong> 0724348770</p>
+    <p><strong>📧 Email:</strong> wafoohealthcare@gmail.com</p>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services-list">
+      <div class="service"><i class="fas fa-stethoscope"></i> Consultation</div>
+      <div class="service"><i class="fas fa-procedures"></i> Inpatient</div>
+      <div class="service"><i class="fas fa-hospital-user"></i> Outpatient</div>
+      <div class="service"><i class="fas fa-prescription-bottle-alt"></i> Pharmacy</div>
+      <div class="service"><i class="fas fa-vials"></i> Laboratory</div>
+      <div class="service"><i class="fas fa-truck"></i> Door-to-Door Delivery</div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team">
+    <h2>Our Team</h2>
+    <div class="team-member">
+      <i class="fas fa-user-md"></i>
+      <h3>Director</h3>
+      <p>Dr. Jame W. Barasa</p>
+    </div>
+    <div class="team-member">
+      <i class="fas fa-users"></i>
+      <h3>Doctors</h3>
+      <p>Our qualified doctors are always ready to provide quality care and attention.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📞 0724348770 | 📧 wafoohealthcare@gmail.com | 📍 Nyeri</p>
+    <form>
+      <input type="text" placeholder="Your Name" required><br>
+      <input type="email" placeholder="Your Email" required><br>
+      <textarea placeholder="Your Message" required></textarea><br>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Wafoo Healthcare | All Rights Reserved</p>
+    <p>
+      <a href="#hero">Home</a> | 
+      <a href="#about">About</a> | 
+      <a href="#services">Services</a> | 
+      <a href="#team">Team</a> | 
+      <a href="#contact">Contact</a>
+    </p>
+  </footer>
+
+</body>
+</html>
